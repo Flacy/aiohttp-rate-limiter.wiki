@@ -23,4 +23,4 @@ setup(app, method='fixed_window', max_requests=1)
 app - The Application of aiohttp<br>
 config - The Config dataclass<br>
 error_handler - The **async** function, that returns Response data. By default return a HTTPToManyRequests error<br>
-params - Custom arguments for set up config<br>
+params - Custom params for set up config<br>

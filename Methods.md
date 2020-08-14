@@ -1,5 +1,7 @@
 Available methods in current build:
 
+> If parameter not have default value, it's means that you **must** specify this parameter
+
 
 ### Fixed Window
 Accept params:

@@ -1,7 +1,7 @@
 # Quickstart
 
 For start you need set up Config dataclass or pass config params to setup function and call them
-```
+```python
 from aiohttp import web
 from aiohttp_rate_limiter import Config, setup
 
@@ -13,7 +13,7 @@ setup(app, config=cfg)
 web.run_app(app)
 ```
 or you can use kwargs
-```
+```python
 ...
 setup(app, method='fixed_window', max_requests=1)
 ...
